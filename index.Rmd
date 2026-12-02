@@ -20,23 +20,7 @@ Pagina inicial del weed
 
 Hola
 
-
-
-```{r resuelto, echo=FALSE}
-datos_pr <- dato %>%
-  filter(!is.na(fse), !is.na(c)) %>%
-  mutate(condicion_UK = as.factor(ifelse(fse == 1, "Presente_UK", "Ausente_UK")))
-
-condicion <- datos_pr %>% pull(condicion_UK)
-conectividad <- datos_pr %>% pull(c)
-
-resultado_ttest <- t.test(conectividad ~ condicion)
-resultado_ttest
-
-datos_pr %>%
-  ggplot(aes(x = condicion_UK, y = c, color = condicion_UK)) +
-  geom_boxplot(show.legend = FALSE, outlier.shape = NA) +
-  geom_jitter(width = 0.3, alpha = 0.4) +
-  labs(x = "", y = "Conectividad entre cultivos (c)") +
-  theme(legend.position = "none")
+```{r}
+datos <- read.csv("tax.discoweed_18Dec2017_zenodo.csv")
 ```
+
