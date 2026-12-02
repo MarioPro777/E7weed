@@ -19,5 +19,3 @@ knitr::opts_chunk$set(echo = TRUE)
 Pagina inicial del weed
 
 Hola
-
-Anda anda Andaaaaaaaa
